@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+# People's comment exports don't belong in the repo
+hn-comments-*.json
+hn-comments-*.md
+hindsight-prompt-*.txt
+*.part
