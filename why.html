@@ -45,24 +45,24 @@
   <main>
     <h1>Why I built this</h1>
     <p>Hi, I'm Abi, a friendly neighborhood dev from Madison, WI.</p>
-    <p>I've deleted a lot of Reddit accounts, and I'm off social media now. Hacker News is the one place I stayed. My comments there go back to 2018 -- my last year of college -- and I learned a lot of what I know about building things from those threads.</p>
+    <p>I've deleted a lot of Reddit accounts, and I'm off social media now. Hacker News is the one place I stayed. My comments there go back to 2018 -&#8288;- my last year of college -&#8288;- and I learned a lot of what I know about building things from those threads.</p>
     <p>I wanted all of it in one place. Partly to keep it, but mostly because I'm curious how my own mind works. Almost nine years of comments is a good way to see how your tastes have changed.</p>
 
     <h2>Getting every comment</h2>
-    <p>The first search tool I tried found 61 of my 272 comments. So Hindsight doesn't search. HN keeps its own list of everything you've ever posted, and this goes down that list and asks for each post by its number. If something won't load, it tells you -- it doesn't act like you never wrote it.</p>
+    <p>The first search tool I tried found 61 of my 272 comments. So Hindsight doesn't search. HN keeps its own list of everything you've ever posted, and this goes down that list and asks for each post by its number. If something won't load, it tells you -&#8288;- it doesn't act like you never wrote it.</p>
 
     <h2>Picking what the AI reads</h2>
-    <p>I wanted a prompt small enough to paste into an ordinary AI chat, so the AI gets a sample -- about 60,000 characters, or roughly 10,000 words. I could have just taken the longest comments, but then one loud year drowns out the rest. So the years take turns:</p>
+    <p>I wanted a prompt small enough to paste into an ordinary AI chat, so the AI gets a sample -&#8288;- about 60,000 characters, or roughly 10,000 words. I could have just taken the longest comments, but then one loud year drowns out the rest. So the years take turns:</p>
     <ol>
       <li>Every year puts in its longest comment, oldest year first. Even a quiet year gets a say.</li>
-      <li>Then they go around again -- each year adds its next longest, and so on. If one won't fit, it gets skipped and a shorter one might still make it. It stops when nothing else fits.</li>
+      <li>Then they go around again -&#8288;- each year adds its next longest, and so on. If one won't fit, it gets skipped and a shorter one might still make it. It stops when nothing else fits.</li>
       <li>Really long comments get shortened, so one essay can't eat the whole sample. The page tells you how many.</li>
       <li>The picks get sorted by date, so the AI reads them in the order they were written.</li>
     </ol>
-    <p>It's not perfect. Long isn't the same as good -- rants get in, and a great one-liner might not. HN doesn't publish comment scores, so I can't go by votes. But there's no randomness in it: the same comments always give you the same sample, and you can read the whole prompt before you send it anywhere. If your AI can handle more, download everything as Markdown and attach that instead.</p>
+    <p>It's not perfect. Long isn't the same as good -&#8288;- rants get in, and a great one-liner might not. HN doesn't publish comment scores, so I can't go by votes. But there's no randomness in it: the same comments always give you the same sample, and you can read the whole prompt before you send it anywhere. If your AI can handle more, download everything as Markdown and attach that instead.</p>
 
     <h2>How it got made</h2>
-    <p>I had a lot of help. Claude wrote the code, and OpenAI's Codex reviewed it and told me it wasn't ready. It was right -- it found ways a comment could go missing without a word, which is the one thing this is supposed to prevent. Those are fixed, and there are tests watching for them now.</p>
+    <p>I had a lot of help. Claude wrote the code, and OpenAI's Codex reviewed it and told me it wasn't ready. It was right -&#8288;- it found ways a comment could go missing without a word, which is the one thing this is supposed to prevent. Those are fixed, and there are tests watching for them now.</p>
     <p>If you try it, I'd love to hear what you found, or how you'd have built it. <a href="https://github.com/abixb/hindsight/issues" rel="noopener">Tell me on GitHub.</a></p>
   </main>
   <footer>Abi · <a href="https://news.ycombinator.com/user?id=abixb" rel="noopener">abixb on Hacker News</a> · <a href="https://github.com/abixb" rel="noopener">GitHub</a></footer>
